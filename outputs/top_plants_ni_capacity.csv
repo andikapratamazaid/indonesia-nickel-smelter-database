@@ -1,0 +1,13 @@
+smelter_id,company_pt,technology,product,capacity_ni_tpa,province
+KPS,PT Karunia Permai Sentosa,RKEF,Ferronickel,185000.0,Maluku Utara
+HUAFEI,PT Huafei Nickel Cobalt,HPAL,MHP,120000.0,Maluku Utara
+HJF,PT Halmahera Jaya Feronikel,RKEF,Ferronickel,95000.0,Maluku Utara
+VALE-SOROWAKO,PT Vale Indonesia Tbk,RKEF + Converter,Nickel Matte,80000.0,Sulawesi Selatan
+ENC,Excelsior Nickel Cobalt,HPAL,MHP; Nickel Sulfate; Cobalt Sulfate; Nickel Cathode,72000.0,Sulawesi Tengah
+BSE,PT Blue Sparking Energy,HPAL,MHP,67000.0,Maluku Utara
+ONC,PT Obi Nickel Cobalt,HPAL,MHP,65000.0,Maluku Utara
+HUAYUE,PT Huayue Nickel Cobalt,HPAL,MHP,60000.0,Sulawesi Tengah
+HPL,PT Halmahera Persada Lygend,HPAL,MHP; Nickel Sulfate,55000.0,Maluku Utara
+QMB,PT QMB New Energy Materials,HPAL,MHP; Nickel Sulfate; Precursor,50000.0,Sulawesi Tengah
+HUAKE,PT Huake Nickel Industry,RKEF + Converter,Nickel Matte,50000.0,Maluku Utara
+ANI,PT Angel Nickel Industry,RKEF,NPI,36000.0,Maluku Utara

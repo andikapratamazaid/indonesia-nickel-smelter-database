@@ -1,0 +1,17 @@
+smelter_id,company_pt,product,capacity_product_tpa
+SMI,PT Sulawesi Mining Investment,NPI,250000.0
+ITSS,PT Indonesia Tsingshan Stainless Steel,Ferronickel (for stainless steel),600000.0
+GCNS,PT Indonesia Guang Ching Nickel and Stainless Steel Industry,NPI,600000.0
+GNI,PT Gunbuster Nickel Industry,NPI,1800000.0
+OSS,PT Obsidian Stainless Steel,NPI,2000000.0
+ANTM-POMALAA,PT Aneka Tambang Tbk,Ferronickel,120000.0
+MSP,PT Megah Surya Pertiwi,Ferronickel,240000.0
+HJF,PT Halmahera Jaya Feronikel,Ferronickel,780000.0
+WANATIARA,PT Wanatiara Persada,Ferronickel,260000.0
+CERIA-RKEF,PT Ceria Nugraha Indotama,Ferronickel,63200.0
+HUADI,PT Huadi Nickel-Alloy Indonesia,NPI,350000.0
+COR,PT COR Industri Indonesia,Ferronickel / NPI,100000.0
+FAJAR-BHAKTI,PT Fajar Bhakti Lintas Nusantara,Ferronickel / NPI,174000.0
+HPL,PT Halmahera Persada Lygend,MHP; Nickel Sulfate,365000.0
+NCH,PT Nickel Cobalt Halmahera,MHP,55000.0
+CERIA-HPAL,PT Ceria Kobalt Indotama,MHP,308000.0
