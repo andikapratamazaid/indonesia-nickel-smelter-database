@@ -62,7 +62,7 @@ python build_dataset.py   # writes data/indonesia_nickel_smelters.csv
 python analysis.py        # writes outputs/ and charts/
 ```
 
-The notebook reads the CSV from `data/` locally, or from any attached dataset folder on Kaggle (`/kaggle/input/**`).
+The notebook reads the CSV from `data/` locally, or from any attached dataset folder on Kaggle (`/kaggle/input/**`). Run it on Kaggle: [Indonesia Nickel Smelter Database Analysis](https://www.kaggle.com/code/andikapratamazaid/indonesia-nickel-smelter-database-analysis).
 
 ## Limitations
 
